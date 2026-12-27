@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1950,
+      "minecraft:time_since_rest": 109427,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:walk_one_cm": 31467,
+      "minecraft:total_world_time": 109427,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 745387,
+      "minecraft:crouch_one_cm": 762,
+      "minecraft:sneak_time": 5760,
+      "minecraft:play_time": 109427,
+      "minecraft:jump": 104,
+      "minecraft:time_since_death": 109427
+    },
+    "minecraft:picked_up": {
+      "minecraft:sweet_berries": 1
+    },
+    "minecraft:used": {
+      "minecraft:red_wool": 230,
+      "minecraft:grass_block": 1,
+      "minecraft:sweet_berries": 5,
+      "minecraft:spruce_leaves": 14,
+      "minecraft:spruce_stairs": 3,
+      "minecraft:red_concrete": 1,
+      "minecraft:birch_stairs": 2,
+      "minecraft:stripped_oak_wood": 25,
+      "minecraft:white_wool": 17,
+      "minecraft:oak_log": 664,
+      "minecraft:oak_stairs": 5,
+      "minecraft:bone_meal": 10,
+      "minecraft:flint_and_steel": 23,
+      "minecraft:dark_oak_stairs": 1,
+      "minecraft:stone_bricks": 75,
+      "minecraft:oak_planks": 17,
+      "minecraft:yellow_wool": 37
+    }
+  },
+  "DataVersion": 5023
+}

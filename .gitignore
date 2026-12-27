@@ -1,0 +1,10 @@
+/logs/
+/cache/
+/libraries/
+/versions/
+/crash-reports/
+/.cache/
+/.bash*
+/.profile
+/plugins/spark/tmp/
+session.lock
